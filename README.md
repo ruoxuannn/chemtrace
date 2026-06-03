@@ -4,6 +4,9 @@
 
 ChemTrace is a multi-agent AI platform that automates the retrosynthetic analysis and procurement scouting workflow for medicinal chemists. It reduces "Search-to-Bench" latency — the time from molecular design to lab experiment — from days to minutes.
 
+> Built at the Encode Club AI London 2026 Hackathon (1st place)
+> I architected and built the backend and AI layer.
+
 ---
 
 ## The Problem
